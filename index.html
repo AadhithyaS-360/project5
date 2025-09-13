@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desert Eagle Blog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Desert Eagle Blog</h1>
+      <p>Technology • Innovation • Growth</p>
+    </header>
+
+    <main>
+      <article>
+        <h2>The Rise of AI in Everyday Life</h2>
+        <p class="meta">By Aadhithya | August 1, 2025</p>
+        <p>
+          Artificial Intelligence is no longer just a buzzword—it’s changing how
+          we work, live, and connect...
+        </p>
+        <div class="full-content">
+          <p>
+            AI powers everything from personal assistants like Siri to advanced
+            data analytics. Its role in healthcare, finance, education, and
+            daily life is expanding at a rapid pace.
+          </p>
+          <p>
+            But with great power comes great responsibility—AI must be
+            transparent and ethical to earn society’s trust.
+          </p>
+        </div>
+        <button class="read-more-btn" onclick="toggleContent(this)">
+          Read More
+        </button>
+      </article>
+
+      <article>
+        <h2>5 Web Development Trends to Watch in 2025</h2>
+        <p class="meta">By karthik | July 25, 2025</p>
+        <p>
+          The web is evolving rapidly. PWAs, serverless architecture, and
+          AI-enhanced UX are just a few trends...
+        </p>
+        <div class="full-content">
+          <p>
+            Other trends include voice search optimization, dark mode, and
+            increased focus on security and accessibility. Staying updated helps
+            developers build smarter, faster, more user-friendly websites.
+          </p>
+        </div>
+        <button class="read-more-btn" onclick="toggleContent(this)">
+          Read More
+        </button>
+      </article>
+
+      <article>
+        <h2>Boosting Productivity with Simple Tech Hacks</h2>
+        <p class="meta">By Don jason | July 15, 2025</p>
+        <p>
+          Time-saving tools and automation can supercharge your daily
+          workflow...
+        </p>
+        <div class="full-content">
+          <p>
+            Try browser extensions, automate tasks with tools like Zapier, and
+            use the Pomodoro technique to stay focused. Productivity isn't about
+            working more—it's about working smarter.
+          </p>
+        </div>
+        <button class="read-more-btn" onclick="toggleContent(this)">
+          Read More
+        </button>
+      </article>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Desert Eagle Blog. All rights reserved.</p>
+    </footer>
+
+    <script>
+      function toggleContent(button) {
+        const content = button.previousElementSibling;
+        const isVisible = content.style.display === "block";
+
+        content.style.display = isVisible ? "none" : "block";
+        button.textContent = isVisible ? "Read More" : "Read Less";
+      }
+    </script>
+  </body>
+</html>
